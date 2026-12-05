@@ -1,0 +1,15 @@
+# Secrets et jeton Microsoft (voir .env.example)
+.env
+.cache/
+
+# Données locales : décisions et mails déjà traités (contiennent des objets de mails)
+data/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+*.egg-info/
+dist/
+build/
