@@ -9,7 +9,7 @@ Chaque étape se termine par quelque chose qu'on peut lancer et voir marcher.
 
 ## Partie A — Le LLM (testable tout de suite, sans Outlook)
 
-- [ ] **1. Parler à Ollama.** Envoyer une question à `gemma4:12b` par l'API compatible OpenAI (`POST {LLM_BASE_URL}/chat/completions` avec `requests`) et afficher la réponse.
+- [x] **1. Parler à Ollama.** Envoyer une question à `gemma4:12b` par l'API compatible OpenAI (`POST {LLM_BASE_URL}/chat/completions` avec `requests`) et afficher la réponse.
   *Notions : format `messages` (rôles `system` / `user`), `reasoning_effort: "none"`, timeout, codes d'erreur HTTP.*
 - [ ] **2. Classer un mail.** Écrire le prompt de tri ; obtenir un JSON `{categorie, confiance, raison}` ; le valider (valeurs inattendues, JSON cassé) ; tester sur des mails fictifs, dont un qui tente une injection.
   *Notions : prompt système, `response_format`, sortie d'un LLM = donnée non fiable, « dans le doute, on ne bouge rien ».*
