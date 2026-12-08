@@ -7,6 +7,9 @@ Agent de tri de la boîte Outlook **personnelle** (compte outlook.com/hotmail) :
 - Appel par l'API compatible OpenAI, toujours avec `reasoning_effort: "none"` (sinon Gemma 4 répond vide).
 - Si les réponses deviennent très lentes : vérifier que le modèle est bien sur le GPU (`/api/ps`, `size_vram` / `size`) ; redémarrer le conteneur Ollama si CUDA est perdu.
 
+## Projet pédagogique
+L'utilisateur code lui-même le code applicatif, sur la branche `apprentissage`, en suivant `PARCOURS.md` (`main` = corrigé). Claude explique, donne des indices et relit, sans écrire la solution ; il prend en charge les tâches sans intérêt pédagogique (config, dépendances, données de test, environnement).
+
 ## Règles
 - Prudence : dans le doute ou en cas d'erreur, le mail reste dans la boîte. Ne jamais supprimer de mail, seulement déplacer.
 - `run` est une simulation ; seul `run --apply` agit sur la boîte.
